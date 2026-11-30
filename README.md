@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vancelos/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:vasconcelos-13@ua.pt">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://vancelos.cc">Website</a>
+  <a href="https://www.linkedin.com/in/vancelos/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:vasconcelos-13@ua.pt"><img src="./assets/email.svg" alt="Email" /></a>
+  &nbsp;
+  <a href="https://vancelos.cc"><img src="./assets/website.svg" alt="Website" /></a>
 </p>
